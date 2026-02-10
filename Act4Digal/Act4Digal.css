@@ -1,0 +1,85 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e3ecf7, #f9fbff);
+}
+
+/* Card */
+.profile-card {
+  background: white;
+  width: 340px;
+  padding: 35px 30px;
+  text-align: center;
+  border-radius: 16px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
+}
+
+/* Profile image */
+.profile-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  padding: 5px;
+  background: linear-gradient(135deg, #4a90e2, #6fc3ff);
+  margin-bottom: 20px;
+}
+
+/* Text */
+.profile-card h1 {
+  color: #222;
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.profile-card h3 {
+  color: #6b7280;
+  font-weight: 500;
+  margin-bottom: 18px;
+}
+
+.profile-card p {
+  color: #555;
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* Button */
+.profile-card button {
+  background: linear-gradient(135deg, #4a90e2, #357abd);
+  color: white;
+  border: none;
+  padding: 12px 26px;
+  border-radius: 25px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.profile-card button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(74, 144, 226, 0.4);
+}
+
+/* 📱 Responsive */
+@media (max-width: 400px) {
+  .profile-card {
+    width: 90%;
+    padding: 30px 20px;
+  }
+}
