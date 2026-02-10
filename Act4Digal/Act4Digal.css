@@ -13,7 +13,7 @@ body {
   background: linear-gradient(135deg, #e3ecf7, #f9fbff);
 }
 
-/* Card */
+
 .profile-card {
   background: white;
   width: 340px;
@@ -29,7 +29,7 @@ body {
   box-shadow: 0 30px 60px rgba(0, 0, 0, 0.12);
 }
 
-/* Profile image */
+
 .profile-card img {
   width: 150px;
   height: 150px;
@@ -39,7 +39,6 @@ body {
   margin-bottom: 20px;
 }
 
-/* Text */
 .profile-card h1 {
   color: #222;
   font-size: 26px;
@@ -59,7 +58,7 @@ body {
   margin-bottom: 25px;
 }
 
-/* Button */
+
 .profile-card button {
   background: linear-gradient(135deg, #4a90e2, #357abd);
   color: white;
@@ -76,10 +75,10 @@ body {
   box-shadow: 0 8px 20px rgba(74, 144, 226, 0.4);
 }
 
-/* 📱 Responsive */
 @media (max-width: 400px) {
   .profile-card {
     width: 90%;
     padding: 30px 20px;
   }
 }
+
